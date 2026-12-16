@@ -6,22 +6,23 @@
 4. VS Code verbinden: Verknüpfe VS Code mit deinem GitHub-Account.
 5. Repo laden & ausführen: Klone bzw. öffne das Repository in VS Code und führe die Inhalte aus.
 6. Erstelle einen Ordner mit Deinem namen und einer .ipynb Datei.
-7. (optional, Branches nicht zwangsläufig notwendig) Erstelle und wechsle zu einem neuen branch mit ``git checkout -b <branch-name>
-(<branch-name> bitte ersetzen mit z.B. git checkout -b mein_zweig)
-8. Füge dort eine md und eine python Zelle hinzu. (jeweils mit Inhalten wie Test oder print("test"))
-9. führe git add . git commit - und git push ausführen.
-10. ((optional, bei Branches)  Im Github-Repo in der Browser-Oberfläche bei Pull Requests, eine neuen Pull Request erstellen
-11. (optional bei PR, anonsten normales merge OK) Auf Annahme warten
+7. Füge dort eine md und eine python Zelle hinzu. (jeweils mit Inhalten wie Test oder print("test"))
+8. führe ```git add .```, ```git commit -m "Deine Nachricht"``` und ```git push``` aus. U.U git pull ausführen, sollte push nicht gehen, danach erneut probieren.
 
-Bei Problemen:
-WEnn Nutzername und Email nicht stimmen
 
-	git config --global user.name [USERNAME]
-	git config --global user.email "your-email@example.com"```
- 	Danach erneut probieren
+# Häufige Probleme:
+- Wenn Nutzername und Email nicht stimmen:
+	
+	```git config --global user.name [USERNAME]```
+	
+	```git config --global user.email "your-email@example.com"```
+ 	
+	Danach erneut probieren
 
-Wenn git in der Konsole nicht erkannt wird:
+- Wenn git in der Konsole nicht erkannt wird:
+
 	```$env:Path += ";$env:LOCALAPPDATA\Programs\Git\cmd"``` (In der PowerShell im VSCODE)
+	
 	VSCode danach neustarten
 
 
