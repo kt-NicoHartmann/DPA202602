@@ -23,9 +23,9 @@ Python Code:
 raw_scores = [1500, -50, 2300, 0, 4200, 1800, -10, 3100, 0, 2700]
 print("Rohdaten:", raw_scores)
 
-# 1. SCHRITT: Daten säubern (Nullen und negative Werte entfernen mit einer for-Schleife)
+# 1. SCHRITT: Daten säubern (Nullen und negative Werte entfernen)
 
-# 2. SCHRITT: Auswerten mit einer while-Schleife (Summe berechnen)
+# 2. SCHRITT: Auswerten (Summe berechnen)
 
 # 3. Schritt: Durchschnitt ermitteln
 
@@ -34,6 +34,7 @@ print("Rohdaten:", raw_scores)
 #   2000 bis 3000 (exklusiv) = Fortgeschritten
 #   Alles darunter = Casual
 #   sonst "Keine gültigen Daten"
-pass
+
+
 ```
  
