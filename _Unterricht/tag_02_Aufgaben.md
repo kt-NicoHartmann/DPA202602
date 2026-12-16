@@ -1,0 +1,39 @@
+# Aufgaben Tag 02
+
+Morgens:
+1. Schreibe eine Funktion `next_step(current_step)`, die für einen
+Schritt eines einfachen Ablaufs den Nachfolger zurückgibt.
+- Auf "start" folgt der String "process"
+- auf "process" folgt der String "output"
+
+Löse das mit einem Dictionary oder mit if/elif.
+
+Für "output" und alle unbekannten Schritte gib `None` zurück.
+Die Eingabe ist ein String.
+
+Nachmittag:
+Du hast die Aufgabe, die Punktestände eines E-Sport-Turniers auszuwerten. Leider hat das Messsystem einen Bug: Manchmal wurden fehlerhafte Werte wie 0 oder negative Zahlen (Abstürze) aufgezeichnet.
+
+Deine Aufgabe ist es, die Daten zu bereinigen und das Gesamtergebnis auszuwerten.
+Vervollständige den untenstehenden Python Code, um die notwendige funktionalität
+
+Python Code:
+```python
+# Rohdaten direkt aus dem Turnier-System (mit Fehlern)
+raw_scores = [1500, -50, 2300, 0, 4200, 1800, -10, 3100, 0, 2700]
+print("Rohdaten:", raw_scores)
+
+# 1. SCHRITT: Daten säubern (Nullen und negative Werte entfernen mit einer for-Schleife)
+
+# 2. SCHRITT: Auswerten mit einer while-Schleife (Summe berechnen)
+
+# 3. Schritt: Durchschnitt ermitteln
+
+# 4. SCHRITT: Leistungsstufe bestimmen
+#   3000 oder mehr = Profi
+#   2000 bis 3000 (exklusiv) = Fortgeschritten
+#   Alles darunter = Casual
+#   sonst "Keine gültigen Daten"
+pass
+```
+ 
