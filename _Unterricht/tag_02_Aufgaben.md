@@ -2,6 +2,8 @@
 
 0. Erstelle deine Lösung innerhalb deines Ordners unseres Repos und pushe sie in den main branch, sobald du fertig bist (oder kurz vor Feierabend).
 
+    [LINK ZUM REPO](https://github.com/kt-NicoHartmann/DPA202602/)
+
     Deine Lösung sollte ein Jupyter-Notebbok sein (Endung .ipynb). Kopiere die Aufgabenstellung in einer MarkDown-Zelle und den gegebenen Code, sowie deine Lösung in eine Python-Zelle.
 
 ## Morgens
