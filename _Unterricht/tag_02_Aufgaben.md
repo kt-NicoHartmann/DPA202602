@@ -1,4 +1,5 @@
 # Aufgaben Tag 02
+0. Erstelle deine Lösung innerhalb deines Ordners unseres Repos und pushe sie in den main branch, sobald du fertig bist (oder kurz vor Feierabend)
 
 Morgens:
 1. Schreibe eine Funktion `next_step(current_step)`, die für einen
@@ -26,11 +27,16 @@ def next_step(current_step):
     >>> next_step("unknown") is None
     True
     """
-    pass
+    if current_step == "start":
+        return "process"
+    elif current_step == "process":
+        return "output"
+    else:
+        return None
 ```
 
 Nachmittag:
-Du hast die Aufgabe, die Punktestände eines E-Sport-Turniers auszuwerten. Leider hat das Messsystem einen Bug: Manchmal wurden fehlerhafte Werte wie 0 oder negative Zahlen (Abstürze) aufgezeichnet.
+2. Du hast die Aufgabe, die Punktestände eines E-Sport-Turniers auszuwerten. Leider hat das Messsystem einen Bug: Manchmal wurden fehlerhafte Werte wie 0 oder negative Zahlen (Abstürze) aufgezeichnet.
 
 Deine Aufgabe ist es, die Daten zu bereinigen und das Gesamtergebnis auszuwerten.
 Vervollständige den untenstehenden Python Code, um die notwendige funktionalität
