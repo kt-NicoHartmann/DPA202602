@@ -106,8 +106,7 @@ reorder_list = []
 #    Sonst gib "Alle Bestände ausreichend" aus.
 ```
 
-### Fallstudie 3: Akku-Ladung per while-Schleife simulieren
-Eine Powerbank lädt ein Gerät in Schritten. Solange der Ladestand unter `100` liegt und kein Überhitzungs-Alarm (`temp > 42`) eintritt, wird weiter geladen.
+4. Eine Powerbank lädt ein Gerät in Schritten. Solange der Ladestand unter `100` liegt und kein Überhitzungs-Alarm (`temp > 42`) eintritt, wird weiter geladen.
 
 ```python
 battery = 65
