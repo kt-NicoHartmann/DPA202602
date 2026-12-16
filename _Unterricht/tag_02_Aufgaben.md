@@ -11,6 +11,24 @@ Löse das mit einem Dictionary oder mit if/elif.
 Für "output" und alle unbekannten Schritte gib `None` zurück.
 Die Eingabe ist ein String.
 
+Lösung:
+```python
+def next_step(current_step):
+    """Schreibe eine Funktion next_step(current_step), die für einen Schritt
+    eines einfachen Ablaufs den Nachfolger zurückgibt.
+
+    >>> next_step("start")
+    'process'
+    >>> next_step("process")
+    'output'
+    >>> next_step("output") is None
+    True
+    >>> next_step("unknown") is None
+    True
+    """
+    pass
+```
+
 Nachmittag:
 Du hast die Aufgabe, die Punktestände eines E-Sport-Turniers auszuwerten. Leider hat das Messsystem einen Bug: Manchmal wurden fehlerhafte Werte wie 0 oder negative Zahlen (Abstürze) aufgezeichnet.
 
