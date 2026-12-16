@@ -4,7 +4,7 @@
 
     [LINK ZUM REPO](https://github.com/kt-NicoHartmann/DPA202602/)
 
-    Deine Lösung sollte ein Jupyter-Notebbok sein (Endung .ipynb). Kopiere die Aufgabenstellung in einer MarkDown-Zelle und den gegebenen Code, sowie deine Lösung in eine Python-Zelle.
+    Deine Lösung sollte ein Jupyter-Notebook sein (Endung .ipynb). Kopiere die Aufgabenstellung in einer MarkDown-Zelle und den gegebenen Code, sowie deine Lösung in eine Python-Zelle.
 
 ## Morgens
 
