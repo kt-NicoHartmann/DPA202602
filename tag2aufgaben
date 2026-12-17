@@ -1,0 +1,37 @@
+
+
+raw_scores = [1500, -50, 2300, 0, 4200, 1800, -10, 3100, 0, 2700]
+
+print("Rohdaten:", raw_scores)
+
+#  Ungültige Werte entfernen
+
+clean_scores = [score for score in raw_scores if score > 0]
+
+print("Bereinigte Daten:", clean_scores)
+
+# Summiere alles gültige
+total_score = sum(clean_scores)
+
+# Durchschnitt ausgeben
+
+if clean_scores:
+    average_score = total_score / len(clean_scores)
+else:
+    average_score = 0
+
+
+if average_score >= 3000:
+    performance = "Profi"
+elif average_score >= 2000:
+    performance = "Fortgeschritten"
+elif average_score > 0:
+    performance = "Anfänger"
+else:
+    performance = "Keine Bewertung möglich"
+
+# Ergebnisse 
+print("\n--- Turnierergebnis ---")
+print("Gesamtpunkte:", total_score)
+print("Durchschnitt:", round(average_score, 2))
+print("Leistungsstufe:", performance)
