@@ -16,7 +16,8 @@ class Fahrzeug:
 
     def __init__(self, marke, km_stand):
         # 1. SCHRITT: Attribute marke und km_stand speichern.
-        pass
+        self.marke = marke
+        self.km_stand = km_stand
 
     def fahren(self, strecke):
         # 2. SCHRITT: Strecke prüfen (nur positive Werte addieren)

@@ -1,0 +1,12 @@
+[
+    {
+        "order_id": "1005",
+        "customer": "Elena",
+        "total": 49.95
+    },
+    {
+        "order_id": "1001",
+        "customer": "Anna",
+        "total": 39.98
+    }
+]
